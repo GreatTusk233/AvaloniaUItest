@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\controls\\animatedpopup.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\controls\\animatedpopup.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\models\\tabitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\models\\tabitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\controls\\clickbutton.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\controls\\clickbutton.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\controls\\animatedpopup.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\controls\\animatedpopup.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\models\\topcornerconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\models\\topcornerconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\models\\pokemonteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\models\\pokemonteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|d:\\aa\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\avalonia\\avaloniathemeswitch\\avaloniathemeswitch\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C00D70-AFA5-48E6-A0A2-ED5FAAA1DC8B}|AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj|solutionrelative:avaloniathemeswitch\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Views\\MainWindow.axaml",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T00:51:11.694Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnimatedPopup.axaml.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml.cs",
+              "ViewState": "AgIAAHUBAAAAAAAAAADwv4UBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:44:01.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClickButton.axaml.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\ClickButton.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Controls\\ClickButton.axaml.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\ClickButton.axaml.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Controls\\ClickButton.axaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:31:50.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TabItemModel.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\TabItemModel.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Models\\TabItemModel.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\TabItemModel.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Models\\TabItemModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T02:32:04.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnimatedPopup.axaml",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Controls\\AnimatedPopup.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T09:08:19.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwCYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:57:23.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TopCornerConverter.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\TopCornerConverter.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Models\\TopCornerConverter.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\TopCornerConverter.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Models\\TopCornerConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T02:32:05.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.axaml",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\App.axaml",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\App.axaml",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\App.axaml",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-18T01:32:33.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PokemonTeam.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\PokemonTeam.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\Models\\PokemonTeam.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\Models\\PokemonTeam.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\Models\\PokemonTeam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T03:33:32.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "AvaloniaThemeSwitch\\ViewLocator.cs",
+              "ToolTip": "D:\\AA\u767D\u70B3\u5F3A\\\u767D\u70B3\u5F3A\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\ViewLocator.cs",
+              "RelativeToolTip": "AvaloniaThemeSwitch\\ViewLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:42:12.039Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

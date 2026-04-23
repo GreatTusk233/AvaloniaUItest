@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <!-- 透明背景（无填充，仅保留绘制区域） -->
+  <rect width="24" height="24" fill="transparent"/>
+  <!-- 加载动画：旋转的环形 -->
+  <circle cx="12" cy="12" r="10" stroke="#ffffff" stroke-width="2" stroke-dasharray="62.83 62.83" stroke-dashoffset="15.71" stroke-linecap="round" fill="transparent">
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      from="0 12 12"
+      to="360 12 12"
+      dur="1.5s"
+      repeatCount="indefinite"
+      ease="linear"/>
+  </circle>
+</svg>

@@ -1,0 +1,56 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AvaloniaThemeSwitch.App"
+             xmlns:local="using:AvaloniaThemeSwitch"
+             xmlns:controls="using:AvaloniaThemeSwitch.Controls"
+             xmlns:dialogHostAvalonia="clr-namespace:DialogHostAvalonia;assembly=DialogHost.Avalonia"
+             RequestedThemeVariant="Light">
+             <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+    <Application.DataTemplates>
+        <local:ViewLocator/>
+    </Application.DataTemplates>
+  
+    
+
+    <Application.Styles>
+       
+        <dialogHostAvalonia:DialogHostStyles />
+        <SimpleTheme />
+        
+    </Application.Styles>
+
+
+    <Application.Resources>
+         <ResourceDictionary>
+             	<ResourceDictionary.MergedDictionaries>
+                <ResourceInclude Source="Controls/ClickButton.axaml" />  
+                <ResourceInclude Source="Controls/AnimatedPopup.axaml" />  
+            </ResourceDictionary.MergedDictionaries>
+         <LinearGradientBrush x:Key="PurpleColor" StartPoint="0%,0%" EndPoint="0%,100%">
+							<GradientStop Offset="0" Color="#e7e1dd" />
+							<GradientStop Offset="0.2" Color="#ad91e3" />
+							<GradientStop Offset="1" Color="#7648d0" />
+						</LinearGradientBrush>
+         <LinearGradientBrush x:Key="GreenColor" StartPoint="0%,0%" EndPoint="0%,100%">
+															<GradientStop Offset="0" Color="#e7e1dd" />
+															<GradientStop Offset="0.2" Color="#96d9c8" />
+															<GradientStop Offset="1" Color="#50bfa4" />
+														</LinearGradientBrush>
+         <LinearGradientBrush x:Key="RedColor" StartPoint="0%,0%" EndPoint="0%,100%">
+															<GradientStop Offset="0" Color="#e7e1dd" />
+															<GradientStop Offset="0.2" Color="#e0bdb0" />
+															<GradientStop Offset="1" Color="#c07b61" />
+														</LinearGradientBrush>
+         <LinearGradientBrush x:Key="BlueColor" StartPoint="0%,0%" EndPoint="0%,100%">
+															<GradientStop Offset="0" Color="#e7e1dd" />
+															<GradientStop Offset="0.2" Color="#b0c7dd" />
+															<GradientStop Offset="1" Color="#7ba1c7" />
+														</LinearGradientBrush>
+
+
+       
+		
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
