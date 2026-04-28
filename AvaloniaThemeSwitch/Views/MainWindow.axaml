@@ -97,11 +97,11 @@ mc:Ignorable="d">
 						<Grid Name="MainGridLeft" ColumnDefinitions="* *">
 
 
-
-							<!--弹出窗口关闭器-->
+<!--
+							--><!--弹出窗口关闭器--><!--
 							<Border IsVisible="{Binding IsNewsPopupOpen}"
 									Background="Transparent" ZIndex="9" Opacity="1"
-									Grid.ColumnSpan="2" PointerPressed="Border_PointerPressed"/>
+									Grid.ColumnSpan="2" PointerPressed="Border_PointerPressed"/>-->
 
 
 							<Panel Grid.Column="0" Grid.ColumnSpan="2">
@@ -322,7 +322,7 @@ mc:Ignorable="d">
 								<StackPanel>
 									<Label Content="Hello"></Label>
 									<Label Content="Hello"></Label>
-									<Expander IsExpanded="True">
+									<Expander IsExpanded="False">
 										<Expander.Header>
 											<TextBlock Text="THIS IS A TOPIC"  FontWeight="Bold" />
 										</Expander.Header>
@@ -342,7 +342,10 @@ mc:Ignorable="d">
 							Spacing="10">
 
 								<StackPanel Margin="0,20,0,0">
-									<Button Name="NewsButton" Width="240" Command="{Binding #NewsPopup.BeginOpen}" >New</Button>
+									<Button Name="NewsButton" Width="240" 
+											Content="{Binding ChannelConfigurationButtonText}"
+											
+											Command="{Binding #NewsPopup.BeginOpen}" ></Button>
 									
 									<Button Name="NewsButtonFlyOut" Width="240" Content="NewsFlyOut" Command="{Binding #NewsPopup.BeginClose}">
 										<Button.Flyout>
