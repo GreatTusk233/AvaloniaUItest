@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj": {}
+    "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj": {}
   },
   "projects": {
-    "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj": {
+    "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
+        "projectUniqueName": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
         "projectName": "AvaloniaThemeSwitch",
-        "projectPath": "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
+        "projectPath": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\obj\\",
+        "outputPath": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "U7eVidPF2RQ=",
+  "dgSpecHash": "DT2Jr9fQNn8=",
   "success": true,
-  "projectFilePath": "D:\\AA白炳强\\白炳强\\Avalonia\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
+  "projectFilePath": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hp\\.nuget\\packages\\avalonia\\11.3.11\\avalonia.11.3.11.nupkg.sha512",
     "C:\\Users\\hp\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.25547.20250602\\avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512",
@@ -66,5 +66,15 @@
     "C:\\Users\\hp\\.nuget\\packages\\xaml.behaviors.interactions.responsive\\11.3.9.5\\xaml.behaviors.interactions.responsive.11.3.9.5.nupkg.sha512",
     "C:\\Users\\hp\\.nuget\\packages\\xaml.behaviors.interactivity\\11.3.9.5\\xaml.behaviors.interactivity.11.3.9.5.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "获取包漏洞数据时出错: 无法加载源 http://10.10.8.5:9100/v3/index.json 的服务索引。",
+      "projectPath": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\AA白炳强\\GitHub_GreatTusk\\AvaloniaUItest\\AvaloniaThemeSwitch\\AvaloniaThemeSwitch.csproj",
+      "targetGraphs": []
+    }
+  ]
 }
